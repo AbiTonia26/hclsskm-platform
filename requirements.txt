@@ -1,0 +1,5 @@
+streamlit>=1.36
+mesa>=2.3
+numpy>=1.26
+openpyxl>=3.1
+pandas>=2.0
